@@ -1,0 +1,28 @@
+body{
+    background-image: radial-gradient(black 75%, red);
+    background-attachment: fixed;
+}
+p{
+    color: white;
+    font-size: 2.5vw;
+}
+.espelho{
+    display: flex;
+    justify-content: center;
+    img{
+        width: 60vw;
+        height: 60vh;
+    }
+}
+.text{
+    display: flex;
+    justify-content: center
+}
+.voltar{
+    display: flex;
+    justify-content: center;
+    a{
+        color: yellow;
+        font-size: 5vw;
+    }
+}

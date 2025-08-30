@@ -1,0 +1,229 @@
+body {
+    background-image: radial-gradient(white 10%, blue);
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+a {
+    color: black;
+}
+
+.esq {
+    align-content: center;
+    justify-items: start;
+    width: 15vw;
+
+}
+
+#img1 {
+    img {
+        padding-left: 0.5vw;
+        height: 60vh;
+        width: 15vw;
+    }
+}
+
+#esqtxt {
+    font-size: 1.6vw;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+#voltar {
+    display: flex;
+    flex-direction: row;
+    width: 9vw;
+    align-items: center;
+    gap: 1vw;
+
+    margin-top: 5vh;
+
+    #voltarImg {
+        height: 3vw;
+        width: 3vw;
+    }
+
+    #voltarTxt {
+        text-decoration: none;
+        color: black;
+        font-size: 2vw;
+    }
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#ttl {
+    font-size: 3.5vw;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+}
+
+#mid {
+    background-image: radial-gradient(blue, white);
+    height: 30vw;
+    width: 50vw;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#midText {
+    display: flex;
+    flex-direction: column;
+    max-width: 38vw;
+    max-height: 35vh;
+
+    text-align: justify;
+    font-size: 1.4vw;
+
+    p {
+        margin-top: 0;
+        margin-bottom: 1vw;
+    }
+}
+
+.dir {
+    width: auto;
+    justify-items: center;
+}
+
+#img2-1 {
+    img {
+        height: 30vh;
+        width: 15vw;
+    }
+}
+
+#img2-2 {
+    img {
+        margin-top: 1vh;
+        height: 30vh;
+        width: 15vw;
+    }
+}
+
+#dirtxt-1 {
+    font-size: 1.6vw;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+#dirtxt-2 {
+    font-size: 1.6vw;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    p {
+        font-size: 2.4vw;
+    }
+
+    a {
+        font-size: 2.4vw;
+    }
+
+    .esq {
+        order: 2;
+        width: 40vw;
+        margin-top: 10vh;
+        justify-items: center;
+        #img1 {
+            img {
+                width: 15vw;
+                height: 40vh;
+            }
+        }
+
+        #esqtxt {
+            font-size: 3vw;
+        }
+
+        #voltar {
+
+            #voltarTxt {
+                font-size: 3vw;
+            }
+        }
+    }
+
+    .dir {
+        order: 3;
+        align-content: center;
+        #img2-1 {
+            img {
+                width: 15vw;
+                height: 20vh;
+            }
+        }
+
+        #img2-2 {
+            img {
+                width: 15vw;
+                height: 20vh;
+            }
+        }
+
+        #dirtxt-1 {
+            font-size: 2vw;
+        }
+
+        #dirtxt-2 {
+            font-size: 2vw;
+        }
+    }
+
+    .text {
+        order: 1;
+        width: 100%;
+        text-align: start;
+        max-height: 26vh;
+        gap: 1vh;
+
+        #ttltxt {
+            font-size: 7vw;
+        }
+
+        #mid {
+            background-image: none;
+            width: 97vw;
+            align-items: start;
+            justify-content: center;
+        }
+
+        #midText {
+            flex-direction: row;
+            justify-content: space-evenly;
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        .paragrafo {
+            display: flex;
+            flex-wrap: wrap;
+            margin-left: 2vw;
+            height: auto;
+            width: 28vw;
+
+            border: 5px solid gainsboro;
+            box-shadow: 5px 5px;
+        }
+    }
+}

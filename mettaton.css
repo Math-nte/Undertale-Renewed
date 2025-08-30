@@ -1,0 +1,241 @@
+body{
+    background-image: radial-gradient(rgba(255, 216, 255, 0.575) 10%, rgb(255, 0, 255));
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: black;
+}
+a{
+    color: black;
+}
+
+.esq{
+    align-content: center;
+    justify-items: center;
+    width: auto;
+}
+#img1-1{
+    img{
+        padding-left: 0.5vw;
+        height: 40vh;
+        width: 16vw;
+    }
+}
+#img1-2{
+    img{
+        padding-left: 0.5vw;
+        height: 40vh;
+        width: 16vw;
+    }
+}
+#esqtxt{
+    font-size: 1.6vw;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#voltar{
+    display: flex;
+    flex-direction: row;
+    width: 16vw;
+    align-items: center;
+    gap: 1vw;
+
+    padding-top: 5vh;
+
+    #voltarImg{
+        height: 3vw;
+        width: 3vw;
+    }
+    #voltarTxt{
+        text-decoration: none;
+        color: black;
+        font-size: 2vw;
+    }
+}
+
+
+#ttl{
+    font-size: 3.5vw;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+}
+
+#mid{
+    background-image: radial-gradient(rgb(255, 0, 255), rgba(255, 216, 255, 0.575) ) ;
+    height: 30vw;
+    width: 50vw;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#midText{
+    display: flex;
+    flex-direction: column;
+    max-width: 38vw;
+    max-height: 35vh;
+
+    text-align: justify;
+    font-size: 1.4vw;
+    p{
+        margin-top: 0;
+        margin-bottom: 1vw;
+    }
+}
+#rdp{
+    text-align: center;
+    font-size: 1.6vw;
+}
+
+
+.dir{
+    width: auto;
+    justify-items: center;
+    align-content: center;
+}
+#img2-1{
+  img{
+        height: 40vh;
+        width: 26vw;
+    }
+}
+#img2-2{
+      img{
+        height: 40vh;
+        width: 26vw;
+    }
+}
+#dirtxt-1{
+    font-size: 1.6vw;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);  
+}
+#dirtxt-2{
+    font-size: 1.6vw;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);  
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    p {
+        font-size: 2.4vw;
+    }
+
+    a {
+        font-size: 2.4vw;
+    }
+
+    .esq {
+        order: 2;
+        width: 40vw;
+        margin-top: 10vh;
+        #img1-1 {
+            img {
+                width: 25vw;
+                height: 25vh;
+            }
+        }
+        #img1-2 {
+            img {
+                width: 25vw;
+                height: 25vh;
+            }
+        }
+
+        #esqtxt {
+            font-size: 3vw;
+
+        }
+
+        #voltar {
+            padding-top: 1vh;
+            #voltarTxt{
+                font-size: 3vw;
+            }
+        }
+    }
+
+    .dir {
+        order: 3;
+        padding-top: 10vh;
+        #img2-1 {
+            img {
+                width: 30vw;
+                height: 25vh;
+            }
+        }
+        #img2-2 {
+            img {
+                width: 30vw;
+                height: 25vh;
+            }
+        }
+
+        #dirtxt-1{
+            font-size: 2vw;
+        }
+        #dirtxt-2{
+            font-size: 2vw;
+        }
+    }
+
+    .text {
+        order: 1;
+        width: 100%;
+        text-align: start;
+        max-height: 26vh;
+        gap: 1vh;
+
+        #ttltxt {
+            font-size: 7vw;
+        }
+
+        #mid {
+            background-image: none;
+            width: 97vw;
+            align-items: start;
+            justify-content: center;
+        }
+
+        #midText {
+            flex-direction: row;
+            justify-content: space-evenly;
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        #rdp{
+            margin-top: 2vh;
+            a{
+            border: 2px solid gainsboro;
+            box-shadow: 2px 2px;
+            }
+        }
+
+        .paragrafo {
+            display: flex;
+            flex-wrap: wrap;
+            margin-left: 2vw;
+            height: auto;
+            width: 28vw;
+
+            border: 5px solid gainsboro;
+            box-shadow: 5px 5px;
+        }
+    }
+}
