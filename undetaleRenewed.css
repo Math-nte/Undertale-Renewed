@@ -1,0 +1,172 @@
+body{
+    color: white
+}
+p{
+    font-size: 20px;
+}
+h1{
+    font-size: 40px;
+}
+a{
+    color: white;
+}
+ul{
+    list-style: url(Almas/determination_point.png);
+    font-size: 20px;
+}
+body{
+    background-image: url(Imagens/stars-background-image.jpeg); 
+    background-color: black;
+    background-size: 100%;
+    background-repeat: repeat-y;
+}
+.title{
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 10vh;
+}
+#annd1{
+    display: flex;
+
+    margin-left: 2vh;
+
+    img{
+        height: 10vh;
+        max-width: 100%;
+    }
+}
+#logo{
+    display: flex;
+
+    img{
+        height: 10vh;
+        max-width: 100%;
+    }
+}
+#annd2{
+    display: flex;
+
+    margin-right: 4vh;
+
+    img{
+        height: 10vh;
+        max-width: 100%;
+    }
+}
+
+
+.mid{
+   display: flex;
+
+   justify-content: space-between;
+
+   h1{
+    color: red;
+   }
+}
+#carac{
+    width: 35%;
+
+    display: flex;
+    flex-wrap: wrap;
+    
+    text-align: justify;
+    margin-left: 5vh;
+
+    background-color: rgba(0, 0, 0, 0.192);
+}
+#hist{
+    width: 35%;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+
+    text-align: end;
+    margin-right: 5vh;
+
+    background-color: rgba(0, 0, 0, 0.192);
+}
+
+.list{
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    margin-top: 10vh;
+    h1{
+        color: red;
+    }
+}
+
+.rodape{
+    color: rgb(2, 247, 255);
+    height: 2vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-around;
+    
+    font-size: 15px;
+    margin-top: 10vh;
+
+    a{
+        color: rgb(2, 247, 255);
+    }
+}
+
+
+
+@media screen and (max-width: 600px){
+    #annd1{
+        display: none;
+    }
+    #annd2{
+        display: none;
+    }
+    .title{
+        justify-content: center;
+    }
+    h1{
+        font-size: 20px;
+    }
+    p{
+        font-size: 13px;
+    }
+    .respMid{
+        display: flex;
+        justify-content: space-between;
+    }
+    .mid{
+        flex-direction: column;
+        width: 40%;
+        #hist{
+            justify-content: start;
+            width: auto;
+            text-align: start;
+            margin-left: 5vh;
+        }
+        #carac{
+            width: auto;
+        }
+    }
+    .list{
+        flex-direction: column;
+        width: 30%;
+        justify-content: space-between;
+        margin-top: 0;
+        ul{
+            font-size: 13px;
+            h1{
+                font-size: 20px;
+            }
+        }
+    }
+    .rodape{
+        font-size: 13px;
+    }
+}
